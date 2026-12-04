@@ -1,5 +1,5 @@
 {
-  "version": "1.5.0",
-  "announcement": "v1.5：适配 2026-12-03 游戏更新（4,993 条），新增 2 条汉化并修正 3 条随版本调整的文案。",
+  "version": "1.6.0",
+  "announcement": "v1.6：适配 2026-12-05 游戏更新（5,023 条），新增 30 条汉化（头套/涂装/造型、新礼包、硬件校验提示等）。",
   "download": "https://github.com/duoluoyuji/RobRun-CN/releases/latest"
 }
